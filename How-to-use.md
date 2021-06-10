@@ -1,13 +1,11 @@
-Open [testnet bscscan](https://testnet.bscscan.com/address/0xF00EFE612C0679098fA0366fe3ca84b518ee6117#writeContract)
+## HZN Faucet
 
-click `Connect to Web3`
-
-find `claimHZN` or `claimPHB` and type `_amount`
-
-if you want to receive `100` token, you should type `100000000000000000000` (100 * 1e18)
+https://testnet.bscscan.com/address/0x94a85A4da6aFA9d6Abb15C680913fBFD69AF5B5E#writeContract
 
 `HZN` amount should smaller than `1,000`
 
-`PHB` amount should smaller than `10,000,000`
+## PHB Faucet
 
-then you will get your `1k` testnet token
+https://testnet.bscscan.com/address/0xfd4d57151d99Fed92adEA49Ecc08417A88C9538f#writeContract
+
+`PHB` amount should smaller than `1,000,000`
