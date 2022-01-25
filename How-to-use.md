@@ -1,5 +1,7 @@
-## HZN Faucet
+## HZN Testnet Faucet
 
-https://testnet.bscscan.com/address/0x94a85A4da6aFA9d6Abb15C680913fBFD69AF5B5E#writeContract
+https://testnet.bscscan.com/address/0xdd65f8e7ee883a8c0de678f54c05b2c346ca27c1#writeContract
 
-`HZN` amount should smaller than `1,000`
+- ClaimHZN: `HZN` amount should smaller than `1,000`
+
+- ClaimzUSD: `zUSD` amount should smaller than `5000`
